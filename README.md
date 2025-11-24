@@ -1,2 +1,0 @@
-# Detergent-Market
-Market Research
